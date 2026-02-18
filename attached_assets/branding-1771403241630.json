@@ -1,0 +1,115 @@
+{
+  "colorScheme": "light",
+  "fonts": [
+    {
+      "family": "Work Sans",
+      "role": "body"
+    },
+    {
+      "family": "Urbanist",
+      "role": "heading"
+    },
+    {
+      "family": "Roboto",
+      "role": "unknown"
+    }
+  ],
+  "colors": {
+    "primary": "#F5A623",
+    "accent": "#007BFF",
+    "background": "#FFFFFF",
+    "textPrimary": "#767676",
+    "link": "#007BFF"
+  },
+  "typography": {
+    "fontFamilies": {
+      "primary": "Work Sans",
+      "heading": "Urbanist"
+    },
+    "fontStacks": {
+      "heading": [
+        "Roboto",
+        "sans-serif"
+      ],
+      "body": [
+        "Work Sans",
+        "Arial",
+        "Helvetica",
+        "sans-serif"
+      ],
+      "paragraph": [
+        "Work Sans",
+        "Arial",
+        "Helvetica",
+        "sans-serif"
+      ]
+    },
+    "fontSizes": {
+      "h1": "15px",
+      "h2": "24px",
+      "body": "15px"
+    }
+  },
+  "spacing": {
+    "baseUnit": 4,
+    "borderRadius": "5px"
+  },
+  "components": {
+    "input": {
+      "background": "#FFFFFF",
+      "textColor": "#777777",
+      "borderColor": "#E6E6E6",
+      "borderRadius": "35px",
+      "borderRadiusCorners": {
+        "topLeft": "35px",
+        "topRight": "35px",
+        "bottomRight": "35px",
+        "bottomLeft": "35px"
+      },
+      "shadow": "none"
+    }
+  },
+  "images": {
+    "logo": "https://peachmart.pk/wp-content/uploads/2023/11/peach-logo-rm-back-5.png.webp",
+    "favicon": "https://peachmart.pk/wp-content/uploads/2023/11/profile_new-01__1_-removebg-preview-1-150x150.png",
+    "ogImage": null,
+    "logoHref": "https://peachmart.pk/",
+    "logoAlt": "Peachmart"
+  },
+  "__llm_logo_reasoning": {
+    "selectedIndex": 0,
+    "reasoning": "Selected #0 because it is visible, located in the header, links to the homepage, and the alt text matches the brand name 'Peachmart'.",
+    "confidence": 0.95,
+    "source": "llm"
+  },
+  "personality": {
+    "tone": "modern",
+    "energy": "medium",
+    "targetAudience": "young adults in Pakistan looking for eyewear"
+  },
+  "designSystem": {
+    "framework": "custom",
+    "componentLibrary": ""
+  },
+  "confidence": {
+    "buttons": 0,
+    "colors": 0.9,
+    "overall": 0.45
+  },
+  "__llm_metadata": {
+    "logoSelection": {
+      "llmCalled": true,
+      "llmSucceeded": true,
+      "finalSource": "llm",
+      "rawLogoSelection": {
+        "selectedLogoIndex": 0,
+        "selectedLogoReasoning": "Selected #0 because it is visible, located in the header, links to the homepage, and the alt text matches the brand name 'Peachmart'.",
+        "confidence": 0.95
+      }
+    },
+    "buttonClassification": {
+      "llmCalled": false,
+      "llmSucceeded": false
+    }
+  }
+}
