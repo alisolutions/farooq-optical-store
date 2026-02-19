@@ -58,7 +58,33 @@ server/
 - **Fonts**: Work Sans (body), Urbanist (headings)
 - **Style**: Clean, modern, responsive with mobile-first approach
 
+## Vercel Deployment
+The project is configured for Vercel deployment alongside the Replit setup:
+```
+api/
+├── _lib/
+│   └── wc.ts               # Shared WooCommerce fetch helper
+└── wc/
+    ├── products/
+    │   ├── index.ts         # GET /api/wc/products
+    │   └── [id].ts          # GET /api/wc/products/:id
+    ├── categories/
+    │   ├── index.ts         # GET /api/wc/categories
+    │   └── [id].ts          # GET /api/wc/categories/:id
+    └── orders.ts            # POST /api/wc/orders
+vercel.json                  # Build config + SPA routing
+```
+
+### Vercel Environment Variables
+- `WC_CONSUMER_KEY` - WooCommerce API key
+- `WC_CONSUMER_SECRET` - WooCommerce API secret
+- `WC_API_URL` (optional) - Override WordPress API base URL (default: https://farooqopticalservice.com/wp-json/wc/v3)
+
 ## Recent Changes
+- Feb 2026: Added Vercel deployment support
+  - Serverless API functions mirroring Express proxy routes
+  - vercel.json with SPA routing and API rewrites
+  - WC_API_URL env var for flexible WordPress backend URL
 - Feb 2026: Initial build - complete headless WooCommerce frontend
   - All pages: Home, Shop, Category, Product, Cart, Checkout, Search, About
   - WooCommerce API proxy with in-memory caching (5 min TTL)
